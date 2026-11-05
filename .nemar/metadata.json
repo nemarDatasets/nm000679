@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS during motor imagery of the right knee (Khan et al. 2025)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of right knee movements (flexion and extension) in healthy participants. Data were recorded with a NIRSport2 system (760 and 850 nm wavelengths) and converted to BIDS-NIRS in SNIRF format. This copy includes 12 raw recordings from the original 22-participant release, with event markers for motor imagery and rest blocks.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system at about 10.17 Hz using continuous-wave dual-wavelength (760 and 850 nm) measurements during block-design motor imagery tasks of the right knee. Raw SNIRF files were converted to BIDS without filtering, resampling, or rescaling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Gilani, Hammad": {
       "orcid": "0000-0002-2036-9601"
@@ -12,6 +17,28 @@
     "Naseer, Noman": {},
     "Mirtaheri, Peyman": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "knee"
+    },
+    {
+      "term": "lower limb"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.29983768.v1",
@@ -34,45 +61,32 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Right Knee fNIRS MI Dataset",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "13.55 MB (13 files)"
+    "173 MB (169 files)"
   ],
   "formats": [
+    ".csv",
+    ".hdr",
     ".json",
+    ".mat",
+    ".md",
+    ".nirs",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tri",
+    ".tsv",
+    ".txt",
+    ".wl1",
+    ".wl2",
+    ".zip"
   ],
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of lower-limb (knee) movements in healthy participants, using a NIRSport2 system with 760 and 850 nm wavelengths. This copy is a BIDS-NIRS (SNIRF) conversion of 12 raw sessions from a public figshare release, which covers 22 participants. The data support research on brain-computer interfaces and rehabilitation for lower-limb motor imagery.",
-  "methods_description": "fNIRS data were recorded with a NIRx NIRSport2 system at about 10.17 Hz using continuous-wave measurements at 760 and 850 nm. Participants performed motor imagery of knee flexion and extension, with task blocks alternating with rest. The BIDS conversion kept the signals unchanged.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "motor imagery"
-    },
-    {
-      "term": "lower limb"
-    },
-    {
-      "term": "knee"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    }
-  ],
-  "source_hash": "86aded60e40d73cded8194b285d5c92a0b2f3c563a9f2ca723e8ad1c8dfc9c85"
+  "source_hash": "038c919d99bedb9805e77d87df610343ac4a8274544fd6934dfca237da9fb9b5"
 }
