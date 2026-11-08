@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during motor imagery of the right knee (Khan et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of right knee movements (flexion and extension) in healthy participants. Data were recorded with a NIRSport2 system (760 and 850 nm wavelengths) and converted to BIDS-NIRS in SNIRF format. This copy includes 12 raw recordings from the original 22-participant release, with event markers for motor imagery and rest blocks.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system at about 10.17 Hz using continuous-wave dual-wavelength (760 and 850 nm) measurements during block-design motor imagery tasks of the right knee. Raw SNIRF files were converted to BIDS without filtering, resampling, or rescaling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of right knee movements (flexion and extension imagery). Data were collected with a NIRx NIRSport2 system (8 sources, 8 detectors, 20 channels, 760/850 nm, 10.1725 Hz). This BIDS-NIRS (SNIRF) copy includes the 12 participants for whom raw recordings are available, out of 22 in the original release.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system using 8 sources and 8 detectors forming 20 channels at 760 and 850 nm, sampled at 10.1725 Hz. Participants performed motor imagery blocks alternating with rest. The raw SNIRF files were converted to BIDS without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -88,5 +88,5 @@
     ".wl2",
     ".zip"
   ],
-  "source_hash": "038c919d99bedb9805e77d87df610343ac4a8274544fd6934dfca237da9fb9b5"
+  "source_hash": "d1012305a5180dfce1905247f40e0e4941c84ed467f8d2916a1f13d433dbab1c"
 }
