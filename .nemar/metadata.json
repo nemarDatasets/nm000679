@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS during motor imagery of the right knee (Khan et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of right knee movements (flexion and extension imagery). Data were collected with a NIRx NIRSport2 system (8 sources, 8 detectors, 20 channels, 760/850 nm, 10.1725 Hz). This BIDS-NIRS (SNIRF) copy includes the 12 participants for whom raw recordings are available, out of 22 in the original release.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system using 8 sources and 8 detectors forming 20 channels at 760 and 850 nm, sampled at 10.1725 Hz. Participants performed motor imagery blocks alternating with rest. The raw SNIRF files were converted to BIDS without filtering, resampling, or rescaling.",
+  "title": "fNIRS with motion during motor imagery of flexion and extension of the right knee in adults (Khan et al. 2025)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of right knee flexion and extension, with motion, in healthy adults. Data were collected with a NIRSport2 system (760/850 nm, 10.1725 Hz, 20 channels). This BIDS-NIRS copy contains 12 raw SNIRF recordings from a larger release of 22 participants, and is part of an open-access lower-limb motor imagery dataset.",
+  "methods_description": "Recordings used a NIRx NIRSport2 system with 8 sources and 8 detectors (20 channels) at 760 and 850 nm, sampled at 10.1725 Hz. Participants performed motor imagery of right knee flexion and extension in block-design trials alternating with rest. Raw SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,9 +34,7 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -67,7 +65,7 @@
     "nirs"
   ],
   "sizes": [
-    "173 MB (169 files)"
+    "174 MB (170 files)"
   ],
   "formats": [
     ".csv",
@@ -88,5 +86,5 @@
     ".wl2",
     ".zip"
   ],
-  "source_hash": "d1012305a5180dfce1905247f40e0e4941c84ed467f8d2916a1f13d433dbab1c"
+  "source_hash": "41ddf9a30ef76ec2b49ac1afbe644f1126362d9c168ff66eaf27a3ba0d6a0df2"
 }
