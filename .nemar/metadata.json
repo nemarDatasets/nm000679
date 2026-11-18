@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS with motion during motor imagery of flexion and extension of the right knee in adults (Khan et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of right knee flexion and extension in healthy adults, using a NIRx NIRSport2 system (8 sources, 8 detectors, 20 channels, 760/850 nm, 10.1725 Hz). The BIDS-NIRS copy includes raw SNIRF recordings from 12 of the 22 participants in the original release, with event markers for rest and imagery blocks. It supports research on lower-limb motor imagery and brain-computer interfaces.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 (8 sources, 8 detectors, 20 channels, wavelengths 760 and 850 nm, sampling rate 10.1725 Hz) while participants performed motor imagery of right knee flexion and extension in alternating task and rest blocks. Raw SNIRF files were converted to BIDS-NIRS without filtering, resampling, or rescaling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of right knee flexion and extension in healthy adults, with participant motion. Signals were recorded with a NIRx NIRSport2 system (8 sources, 8 detectors, 20 channels, 760/850 nm, 10.1725 Hz). This BIDS-NIRS copy converts 12 of the 22 participants' raw SNIRF sessions from the public figshare release, with event markers and auxiliary accelerometer/gyroscope channels.",
+  "methods_description": "fNIRS data were collected with a NIRx NIRSport2 system (8 sources, 8 detectors, 20 channels) at 760 and 850 nm with a sampling rate of 10.1725 Hz. Participants performed motor imagery of right knee flexion and extension in block-design trials alternating with rest. Raw SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -88,5 +88,5 @@
     ".wl2",
     ".zip"
   ],
-  "source_hash": "4af3b2669ee49f474551d6236db9054ae3d2e5716ddf64b9a506afb268d73c0c"
+  "source_hash": "890e639764d35cae3bfc7498b1c6ab614157489e360c33e543ebe4d09be417fb"
 }
