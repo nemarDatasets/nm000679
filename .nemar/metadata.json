@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS with motion during motor imagery of flexion and extension of the right knee in adults (Khan et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of right knee flexion and extension in healthy adults. Signals were recorded with a NIRx NIRSport2 system (8 sources, 8 detectors, 20 channels, 760/850 nm, 10.1725 Hz). This BIDS-NIRS copy includes 12 raw SNIRF recordings from the original 22-participant release, with event markers for rest and imagery blocks.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 (8 sources, 8 detectors, 20 channels, 760 and 850 nm wavelengths, 10.1725 Hz sampling rate) during block-design motor imagery of right knee flexion and extension, with accelerometer and gyroscope auxiliary channels. Raw SNIRF files were converted to BIDS without filtering or resampling.",
+  "title": "Right Knee fNIRS MI Dataset",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of right knee flexion and extension in healthy adults. Data were collected with a NIRx NIRSport2 system (8 sources, 8 detectors, 20 channels, 760/850 nm, 10.1725 Hz). This copy is a BIDS-NIRS (SNIRF) conversion of the 12 participants who have raw recordings, out of 22 in the original release.",
+  "methods_description": "Recordings used a NIRx NIRSport2 continuous-wave fNIRS system with 8 sources and 8 detectors forming 20 channels at 760 and 850 nm, sampled at 10.1725 Hz. Participants performed motor imagery blocks of right knee flexion and extension alternating with rest blocks. Raw SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,7 +25,7 @@
       "term": "motor imagery"
     },
     {
-      "term": "knee flexion and extension"
+      "term": "knee"
     },
     {
       "term": "lower limb"
@@ -86,7 +86,8 @@
     ".txt",
     ".wl1",
     ".wl2",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "952ac569a3c0eb56e3da2ca8dd82feebe8dfa79974c8e017e9f458b849ac448f"
+  "source_hash": "b320cc1c485365f0ddc7d7b5ada64fc9569481b09306610961ec8f0409364d40"
 }
