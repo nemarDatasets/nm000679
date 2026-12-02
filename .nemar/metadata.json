@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Right Knee fNIRS MI Dataset",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of right-knee flexion and extension in healthy adults. Data were collected with a NIRx NIRSport2 system (760/850 nm, 10.1725 Hz). This copy contains the 12 participants with raw SNIRF recordings, converted to BIDS-NIRS from the original figshare release, which comprises 22 participants in total.",
-  "methods_description": "Recordings were made with a NIRx NIRSport2 (8 sources, 8 detectors, 20 channels, wavelengths 760 and 850 nm) at 10.1725 Hz during motor imagery blocks of right-knee movements, with rest blocks alternating with task blocks. The raw SNIRF files were converted to BIDS-NIRS without filtering, resampling or rescaling of the signals.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of lower-limb right knee movements (flexion and extension). Recordings were made with a NIRSport2 system at 10.1725 Hz. This BIDS-NIRS (SNIRF) copy includes the 12 participants with raw recordings out of the 22 in the original release. It is a signal-identical conversion of the public figshare release.",
+  "methods_description": "fNIRS signals were recorded with a NIRx NIRSport2 system at 10.1725 Hz using 760 and 850 nm wavelengths, during motor imagery blocks alternating with rest. The raw SNIRF files were converted to BIDS-NIRS without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,10 +25,10 @@
       "term": "motor imagery"
     },
     {
-      "term": "lower limb"
+      "term": "knee"
     },
     {
-      "term": "knee"
+      "term": "lower limb"
     },
     {
       "term": "brain-computer interface"
@@ -70,22 +70,14 @@
     "174 MB (170 files)"
   ],
   "formats": [
-    ".csv",
-    ".hdr",
     ".json",
-    ".mat",
     ".md",
-    ".nirs",
     ".py",
     ".sh",
     ".snirf",
-    ".tri",
     ".tsv",
     ".txt",
-    ".wl1",
-    ".wl2",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "c9b0b10953606b35abf28f610705f68beb6d6f2b95f6a8427ffc255ccb35ca13"
+  "source_hash": "1af30afd154dfbd034bf996cc5106f80184c80d7fa128915909464dc54c6b897"
 }
