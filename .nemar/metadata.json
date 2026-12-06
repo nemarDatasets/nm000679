@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Right Knee fNIRS MI Dataset",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of lower-limb right knee movements (flexion and extension). Recordings were made with a NIRSport2 system at 10.1725 Hz. This BIDS-NIRS (SNIRF) copy includes the 12 participants with raw recordings out of the 22 in the original release. It is a signal-identical conversion of the public figshare release.",
-  "methods_description": "fNIRS signals were recorded with a NIRx NIRSport2 system at 10.1725 Hz using 760 and 850 nm wavelengths, during motor imagery blocks alternating with rest. The raw SNIRF files were converted to BIDS-NIRS without filtering, resampling or rescaling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of lower-limb knee movements (flexion and extension) in healthy participants. Recordings were made with a NIRSport2 system at about 10.17 Hz. This copy is a BIDS-NIRS (SNIRF) conversion of 12 participants' raw sessions from a public figshare release. The conversion is signal-identical to the source.",
+  "methods_description": "Data were recorded with an NIRx NIRSport2 continuous-wave fNIRS system (760 and 850 nm wavelengths) at a sampling frequency of 10.1725 Hz during motor imagery blocks interleaved with rest. Raw SNIRF files were converted to BIDS-NIRS without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,10 +25,10 @@
       "term": "motor imagery"
     },
     {
-      "term": "knee"
+      "term": "lower limb"
     },
     {
-      "term": "lower limb"
+      "term": "knee"
     },
     {
       "term": "brain-computer interface"
@@ -67,7 +67,7 @@
     "nirs"
   ],
   "sizes": [
-    "174 MB (170 files)"
+    "188 MB (182 files)"
   ],
   "formats": [
     ".json",
@@ -79,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "1af30afd154dfbd034bf996cc5106f80184c80d7fa128915909464dc54c6b897"
+  "source_hash": "4991fe334a52d467df9046f0af4fd8655d04b7b4c7562f7bd9105835fd201f93"
 }
