@@ -96,3 +96,7 @@ Gilani, Hammad, Khan, Haroon, Minhas, Hamza Shabbir, Naseer, Noman, Mirtaheri, P
 ## Known issues
 
 - Paper/report check, participants.n: the paper states 22 (doi:10.3389/frobt.2025.1695169, page 5 ; page 3, paragraph 18); the deposited data show 12 (match note: 21 healthy participants plus one participant with a lower-limb amputation; raw recordings for 12 of them are in this release). The data were kept as released (raw data are the reference).
+
+## Source files not included in this release
+
+The original upstream files that the BIDS conversion was made from (1 x .tsv) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
