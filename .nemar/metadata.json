@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Right Knee fNIRS MI Dataset",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of lower-limb knee movements (flexion and extension) in healthy participants. Recordings were made with a NIRSport2 system at about 10.17 Hz. This copy is a BIDS-NIRS (SNIRF) conversion of 12 participants' raw sessions from a public figshare release. The conversion is signal-identical to the source.",
-  "methods_description": "Data were recorded with an NIRx NIRSport2 continuous-wave fNIRS system (760 and 850 nm wavelengths) at a sampling frequency of 10.1725 Hz during motor imagery blocks interleaved with rest. Raw SNIRF files were converted to BIDS-NIRS without filtering, resampling, or rescaling.",
+  "description": "Continuous-wave fNIRS recordings of right-knee motor imagery from 12 participants, converted to BIDS-NIRS from a public Figshare deposit. Data were acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 760 and 850 nm). The recordings are the right-knee subset of a larger 22-participant lower-limb motor imagery cohort that includes one participant with an above-knee amputation.",
+  "methods_description": "Recordings were acquired on a NIRx NIRSport2 continuous-wave system at 10.1725 Hz with 8 sources and 8 detectors, giving 20 source-detector pairs at 760 and 850 nm (40 channels per SNIRF file). Participants performed a right-knee motor imagery task. The data are stored as SNIRF 1.1 files with a montage derivative and a NeuralReport quality-control summary.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,18 +25,16 @@
       "term": "motor imagery"
     },
     {
-      "term": "lower limb"
+      "term": "knee"
     },
     {
-      "term": "knee"
+      "term": "lower limb"
     },
     {
       "term": "brain-computer interface"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "amputation"
     }
   ],
   "related_identifiers": [
@@ -70,6 +68,7 @@
     "188 MB (182 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -79,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "4991fe334a52d467df9046f0af4fd8655d04b7b4c7562f7bd9105835fd201f93"
+  "source_hash": "ea1bd048b4e7c59372fbad779a77218ac4203134b125a1313d37d91a16a70d8d"
 }
