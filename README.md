@@ -16,3 +16,9 @@ BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of `12` cont
 
 - **Licence recorded for this deposit:** `CC-BY-4.0` (matching the upstream release `10.6084/m9.figshare.29983768.v1` Version `1` and covering the converted BIDS-NIRS files and `derivatives/neuralreport/`; see `LICENSE`).
 - **Ethics approvals recorded in `dataset_description.json`:** `"Ethical approval for the study was granted by the Ethical Committee at Air University (Approval No. AU/EA/2021/03/003)."`; `"Ethical approval for the study was granted by the Ethical Committee at Air University (Approval No. AU/EA/2023/02/008)."` (see `10.3389/frobt.2025.1695169`).
+
+## Directory layout
+- `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-motorimagery_events.json`: BIDS root metadata and official CC-BY-4.0 license text.
+- `sub-p001/`..`sub-p012/nirs/`: 12 subject directories containing 12 continuous-wave SNIRF recordings (`*_task-motorimagery_nirs.snirf`, 40 channels at 10.1725 Hz) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
+- `code/`: BIDS-NIRS conversion and QC scripts.
+- `derivatives/neuralreport/` and `derivatives/fnirs-montage/`: automated signal-quality report and optode montage coordinates.
