@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Right Knee fNIRS MI Dataset",
-  "description": "This dataset contains continuous-wave fNIRS recordings from 12 participants performing right-knee motor imagery. It is the right-knee subset of a 22-participant multi-joint cohort (21 healthy adults and 1 participant with a right above-knee amputation). Data were acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 760 and 850 nm) and converted to BIDS-NIRS with SNIRF files, montage derivatives and quality-control reports.",
-  "methods_description": "Recorded on a NIRx NIRSport2 continuous-wave system at about 10.17 Hz with 8 sources and 8 detectors. This gives 20 source-detector pairs at 760 and 850 nm, or 40 channels per recording. Participants performed a right-knee motor imagery task. The upstream data were converted to BIDS-NIRS (SNIRF 1.1) with automated quality-control reporting.",
+  "description": "A continuous-wave fNIRS dataset of right-knee motor imagery recorded from 12 participants with a NIRx NIRSport2 system (8 sources, 8 detectors, 760 and 850 nm, about 10.17 Hz). It is the right-knee subset of a larger 22-participant multi-joint lower-limb cohort, which included 21 healthy adults and one participant with a right above-knee amputation. The data are converted to BIDS-NIRS (SNIRF) and include a montage derivative and a quality-control summary.",
+  "methods_description": "Continuous-wave fNIRS was acquired with a NIRx NIRSport2 system using 8 sources and 8 detectors, giving 20 source-detector pairs at 760 and 850 nm (40 channels) sampled at about 10.17 Hz during a right-knee motor imagery task. Recordings were converted to SNIRF and BIDS-NIRS, with measurement dates coarsened to January 1 of the recording year.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,10 +25,10 @@
       "term": "motor imagery"
     },
     {
-      "term": "knee"
+      "term": "lower limb"
     },
     {
-      "term": "lower limb"
+      "term": "knee"
     },
     {
       "term": "brain-computer interface"
@@ -80,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "62371691c6d7df3a0816b943ca93cca982988a92118f9e4015484f6abfd73828"
+  "source_hash": "8b7c463178fe0fca4350abd573fb56babbfbdd9808ff254146e45f1f23c2393c"
 }
