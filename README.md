@@ -23,7 +23,7 @@ BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of all `22` 
 - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-motorimagery_events.json`: BIDS root metadata, task event sidecars, and official `CC-BY-4.0` license text.
 - `sub-p001` .. `sub-p022` (`22` participant folders, `sub-*/nirs/`): `22` `*_nirs.snirf` recordings (`40` channels at `10.17` Hz) and BIDS sidecars.
 - `derivatives/neuralreport/`: automated quality-control derivative (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
-- `derivatives/fnirs-montage/`: fsaverage-coregistered optode and channel geometry derivative.
+- `derivatives/fnirs-montage/`: fsaverage-coregistered optode and channel geometry derivative (currently covers 12 of the 22 participants from the initial release).
 - `code/`: BIDS conversion and curation scripts.
 
 ## Privacy
