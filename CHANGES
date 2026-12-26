@@ -1,3 +1,8 @@
+1.0.21	2026-12-26
+	- Rebuilt full 22/22 raw recording release (sub-p001..sub-p022) from Figshare 29983768, recovering the 10 recordings previously overwritten under 12 names.
+	- Rewrote all 22 SNIRF files anew in HDF5 write mode with MeasurementDate set to placeholder 1985-01-01 and MeasurementTime set to 00:00:00 (zero residual raw date bytes anywhere in the files).
+	- Regenerated events.tsv from SNIRF stim groups (13-15 events for sub-p001..sub-p020; sub-p021 and sub-p022 have no stim events) and updated README.md, participants.tsv, and derivatives/neuralreport.
+
 1.0.20	2026-12-26
 	- Added exact knee MI event-code meanings from companion paper 10.3389/frobt.2025.1695169 (0 = rest/baseline; 1 and 2 = knee flexion and extension MI tasks, 3 repetitions each per run).
 

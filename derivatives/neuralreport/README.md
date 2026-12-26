@@ -6,9 +6,9 @@ Automated signal quality and feasibility summary for `Right Knee fNIRS MI Datase
 - **Modality**: FNIRS
 - **Tier**: light
 - **NeuralReport Mode**: route_study+validate_study(fnirs)
-- **Subjects Analyzed**: 12
-- **Recordings Loaded**: 12 / 12
-- **Total Recording Duration**: 0.6087 hours
+- **Subjects Analyzed**: 22
+- **Recordings Loaded**: 22 / 22
+- **Total Recording Duration**: 1.1139 hours
 - **Sampling Frequencies (Hz)**: 10.1725
 - **Channel Counts**: {'min': 40, 'max': 40, 'median': 40.0, 'unique': [40]}
 - **Bad Channel Fraction**: 0.0000
