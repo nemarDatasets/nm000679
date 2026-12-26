@@ -1,3 +1,6 @@
+1.0.20	2026-12-26
+	- Added exact knee MI event-code meanings from companion paper 10.3389/frobt.2025.1695169 (0 = rest/baseline; 1 and 2 = knee flexion and extension MI tasks, 3 repetitions each per run).
+
 1.0.19	2026-12-26
 	- Reconciled README.md MeasurementDate statement to unknown (matching all 12 SNIRF files and CHANGES 1.0.15).
 	- Added Experimental protocol and participant subset section documenting event structure (15 events, 10 s duration, trial_type 0/1/2) and stating that participants.tsv does not identify whether the above-knee amputation participant is among the 12 released.
