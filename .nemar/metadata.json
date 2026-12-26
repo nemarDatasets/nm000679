@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Right Knee fNIRS MI Dataset",
-  "description": "Continuous-wave fNIRS recordings from 12 participants performing right-knee motor imagery (flexion and extension), converted to BIDS-NIRS from a Figshare release. It is a subset of a 22-participant multi-joint lower-limb cohort that includes healthy adults and one participant with a right above-knee amputation. Data were acquired on a NIRx NIRSport2 system with 40 channels at two wavelengths (760 and 850 nm), and the dataset includes optode montage coordinates and a quality-control report.",
-  "methods_description": "Recorded with a NIRx NIRSport2 (8 sources, 8 detectors, 20 source-detector pairs, 760 and 850 nm, about 10.17 Hz). Each run began with an initial rest, then 3 repetitions each of interleaved 5 s knee flexion and extension motor imagery tasks, each followed by 10 s of rest, and ended with a final rest.",
+  "description": "Raw continuous-wave fNIRS recordings from 22 participants (21 healthy adults and one with a right above-knee amputation) performing right-knee motor imagery. Participants imagined knee flexion and extension following on-screen cues. Data were acquired with a NIRx NIRSport2 system and converted to BIDS-NIRS (SNIRF) format from the original Figshare release.",
+  "methods_description": "Recorded on a NIRx NIRSport2 system at 10.1725 Hz with 8 sources and 8 detectors (20 source-detector pairs at 760 and 850 nm, 40 channels). Participants performed cued motor imagery of knee flexion and extension, with 3 repetitions of each task per run and rest/baseline periods.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -65,7 +65,7 @@
     "nirs"
   ],
   "sizes": [
-    "188 MB (182 files)"
+    "201 MB (204 files)"
   ],
   "formats": [
     ".html",
@@ -78,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "24e094b73eb3ea27ac35c4800b681633c4c948c182ff86c71d23b5f4a05d8379"
+  "source_hash": "d4a5a07e3509f6f37d5b5b156efae18d8134795214e2c49af81a921c1c2ac8f8"
 }
