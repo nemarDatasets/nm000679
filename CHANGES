@@ -1,3 +1,7 @@
+1.0.19	2026-12-26
+	- Reconciled README.md MeasurementDate statement to unknown (matching all 12 SNIRF files and CHANGES 1.0.15).
+	- Added Experimental protocol and participant subset section documenting event structure (15 events, 10 s duration, trial_type 0/1/2) and stating that participants.tsv does not identify whether the above-knee amputation participant is among the 12 released.
+
 1.0.18	2026-12-20
 	- Renamed README to README.md and added Directory layout section matching all 12 subjects (40 channels, 10.1725 Hz).
 	- Cleaned historical removed-path tokens in CHANGES, verified official CC-BY-4.0 LICENSE file, and normalized CHANGES headers to tab-separated semver.
