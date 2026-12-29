@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Right Knee fNIRS MI Dataset",
-  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings from 22 participants (21 healthy adults and one with a right above-knee amputation) performing right-knee motor imagery. Participants imagined knee flexion and extension following on-screen cues. Data were acquired on a NIRx NIRSport2 system with 8 sources and 8 detectors at two wavelengths, yielding 40 channels per SNIRF recording.",
-  "methods_description": "Recordings were acquired with a NIRx NIRSport2 continuous-wave system at about 10.17 Hz using 8 sources and 8 detectors (20 source-detector pairs at 760 and 850 nm, 40 channels). Participants performed cued motor imagery of knee flexion and extension, with 3 repetitions per task in each run and rest as baseline. Files were converted to SNIRF 1.1 within BIDS 1.10.0.",
+  "description": "A BIDS-NIRS conversion of 22 continuous-wave fNIRS recordings of right-knee motor imagery, one per participant (21 healthy adults and 1 with a right above-knee amputation). Participants imagined knee flexion and extension following on-screen cues. The data were acquired with a NIRx NIRSport2 system and converted from the Figshare release that accompanies a Frontiers in Robotics and AI publication.",
+  "methods_description": "Data were recorded with a NIRx NIRSport2 continuous-wave system at about 10.17 Hz using 8 sources and 8 detectors. The 20 source-detector pairs were measured at 760 and 850 nm, giving 40 channels per recording. Participants imagined knee flexion and extension following on-screen cues. Recordings were stored as SNIRF 1.1 files, and acquisition dates were anonymized.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,11 +22,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "motor imagery"
     },
     {
@@ -39,7 +34,10 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "amputation"
+      "term": "Amputation, Surgical",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000671"
     }
   ],
   "related_identifiers": [
@@ -70,7 +68,7 @@
     "nirs"
   ],
   "sizes": [
-    "203 MB (207 files)"
+    "12.90 MB (23 files)"
   ],
   "formats": [
     ".html",
@@ -83,5 +81,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "870f778ce7b4d2ad32fb79ec87e77570580b1377814d07164d57d14cc9579c41"
+  "source_hash": "a753e338d4087b0cd5583c5b8a1426a7190109304f7e0b805ade31fca9ad1550"
 }
