@@ -5,7 +5,7 @@
 BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of all `22` raw continuous-wave fNIRS recordings across `22` participants (`sub-p001`..`sub-p022`) from `10.6084/m9.figshare.29983768.v1` (Version `1`, `CC-BY-4.0`), accompanying `10.3389/frobt.2025.1695169`.
 
 - **Cohort and recordings (`22` participants, `22` SNIRF recordings):** Full conversion of all `22` raw right-knee motor-imagery (`task-motorimagery`) SNIRF recordings in the pinned Figshare deposit (`10.6084/m9.figshare.29983768.v1`), one per participant (`sub-p001`..`sub-p022`). The study (`https://doi.org/10.3389/frobt.2025.1695169`) describes `21` healthy adults and `1` participant with a right above-knee amputation. Acquired on a NIRx NIRSport2 system at `10.1725 Hz` across `8` sources and `8` detectors (`20` source-detector pairs measured at `760.0` nm and `850.0` nm = `40` `NIRSCWAMPLITUDE` channels per SNIRF file, `units: n/a`).
-- **Task and events:** Per the paper, participants imagined knee flexion and extension following on-screen cues (`0` = rest/baseline; `1` and `2` = knee flexion and extension MI tasks, 3 repetitions each per run). `sub-p001`..`sub-p020` have `13–15` stimulus events each in `*_events.tsv`; `sub-p021` and `sub-p022` have no `*_events.tsv` because their source SNIRF files contain no stimulus events.
+- **Task and events:** Per the paper, participants imagined knee flexion and extension following on-screen cues. The `trial_type` values `0`, `1` and `2` in `*_events.tsv` are the marker codes stored in the SNIRF files; the source does not explain them, so this conversion does not assign them task names. `sub-p001`..`sub-p020` have `13–15` stimulus events each in `*_events.tsv`; `sub-p021` and `sub-p022` have no `*_events.tsv` because their source SNIRF files contain no stimulus events.
 - **Omitted upstream files:** Native NIRx `.zip` source archives, duplicate Homer `.nirs` and filtered derivative `.snirf` copies, `_probeInfo.mat` and `_lsl.tri` auxiliary files, and `.csv` tables remain available at `https://doi.org/10.6084/m9.figshare.29983768.v1`.
 
 ## Upstream data citation and published study
@@ -23,7 +23,7 @@ BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of all `22` 
 - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-motorimagery_events.json`: BIDS root metadata, task event sidecars, and official `CC-BY-4.0` license text.
 - `sub-p001` .. `sub-p022` (`22` participant folders, `sub-*/nirs/`): `22` `*_nirs.snirf` recordings (`40` channels at `10.17` Hz) and BIDS sidecars.
 - `derivatives/neuralreport/`: automated quality-control derivative (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
-- `derivatives/fnirs-montage/`: fsaverage-coregistered optode and channel geometry derivative (covers 12 of 22 subjects from the initial release).
+- `derivatives/fnirs-montage/`: fsaverage-coregistered optode and channel geometry derivative (one montage for all 22 recordings, which use the same probe).
 - `code/`: BIDS conversion and curation scripts.
 
 ## Privacy

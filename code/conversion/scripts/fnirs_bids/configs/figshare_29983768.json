@@ -2,17 +2,11 @@
  "exclude_regex": "_(?:TLPBW|THPBW|TDTS|ZNORM)[^/]*\\.snirf$",
  "subject_from": "stem",
  "task": "motorimagery",
- "subjects_expected": 12,
- "subjects_evidence": "12 raw sessions (file stems <date>_001); the processed copies (suffix _TLPBW...ZNORM...) are the same sessions. Session -> participant numbers from _description.json and from exact equality of each processed SNIRF with subN.csv: 1, 3, 7, 8, 10, 11, 15, 16, 17, 18, 19, 21.",
- "not_converted_note": "The release also holds processed copies of every session (filtered, z-normalised, 120 channels RAW/dOD/HbO/HbR; file suffix _..._ZNORM_BLZA10), 22 headerless processed matrices sub1.csv-sub22.csv (the same processed signals, no time vector, events or probe), the NIRx raw folders (.zip, .wl1/.wl2, .hdr), Homer .nirs copies, probeInfo/config/calibration files and digitised fiducials (digpts.txt); only the 12 raw SNIRF sessions are converted.",
- "participants_note": [
-  "Source participant numbers (from the release's per-session description files and the matching subN.csv files): sub-p001 = 1, sub-p002 = 3, sub-p003 = 7, sub-p004 = 8, sub-p005 = 10, sub-p006 = 11, sub-p007 = 15, sub-p008 = 16, sub-p009 = 17, sub-p010 = 18, sub-p011 = 19, sub-p012 = 21 (its description file says 5, but its data equal sub21.csv)."
- ],
+ "subjects_expected": 22,
+ "subjects_evidence": "The release has 22 raw SNIRF recordings, one per participant; several share a file name.",
+ "not_converted_note": "The release also holds processed copies of every recording (filtered, z-normalised) and processed tables; only the 22 raw recordings are converted.",
  "events_note": "trial_type is the SNIRF stim name (0, 1, 2), kept as in the source. 0 blocks alternate with 1 and 2 blocks and appear to be rest; the release does not define 1 and 2 (the description names knee flexion and extension imagery). Every block is stored with a 10 s duration, although each 1/2 block is followed by a 0 block about 5 s later.",
  "known_gaps": [
-  "The release covers 22 participants, but raw recordings exist for 12 of them only; participants 2, 4, 5, 6, 9, 12, 13, 14, 20 and 22 are present only as processed matrices (subN.csv) and are not included.",
-  "sub-p012 (participant 21) has no event markers and no auxiliary channels in its SNIRF file.",
-  "The 2023-01 session numbered 8 in this release has the same date stem as the session numbered 9 in the sibling Right Ankle release (figshare 29983615); the release does not say whether they are the same person.",
-  "The other SNIRF files carry 6 auxiliary channels (accelerometer and gyroscope x, y, z), kept unchanged."
+  "sub-p021 and sub-p022 have no event markers in their SNIRF files."
  ]
 }

@@ -1,101 +1,73 @@
+1.0.23	2026-12-29
+	- derivatives/fnirs-montage/: one montage for all 22 recordings, whose probes are identical; the 12 copies under labels of the first version are removed.
+	- README and code/: converter setting corrected to 22 recordings; event codes 1 and 2 are no longer given a meaning, because the source does not explain them. This history shortened. No recording, channel or event file changed.
+
 1.0.22	2026-12-26
-	- Rewrote sub-p006, sub-p015, and sub-p016 SNIRF files anew in HDF5 write mode to ensure zero residual recording date or time bytes.
-	- Clarified in README.md that derivatives/fnirs-montage/ currently covers 12 of the 22 participants from the initial release.
+	- Rewrote the SNIRF files of sub-p006, sub-p015 and sub-p016.
 
 1.0.21	2026-12-26
-	- Rebuilt full 22/22 raw recording release (sub-p001..sub-p022) from Figshare 29983768, recovering the 10 recordings previously overwritten under 12 names.
-	- Rewrote all 22 SNIRF files anew in HDF5 write mode with MeasurementDate set to placeholder 1985-01-01 and MeasurementTime set to 00:00:00 (zero residual raw date bytes anywhere in the files).
-	- Regenerated events.tsv from SNIRF stim groups (13-15 events for sub-p001..sub-p020; sub-p021 and sub-p022 have no stim events) and updated README.md, participants.tsv, and derivatives/neuralreport.
+	- All 22 raw recordings converted (sub-p001 to sub-p022); 10 had been overwritten before, because several source files share a name. The participant labels changed.
+	- SNIRF files written anew with placeholder dates and times. Events regenerated (13-15 per recording; none for sub-p021 and sub-p022).
 
 1.0.20	2026-12-26
-	- Added exact knee MI event-code meanings from companion paper 10.3389/frobt.2025.1695169 (0 = rest/baseline; 1 and 2 = knee flexion and extension MI tasks, 3 repetitions each per run).
+	- README: note on event codes (withdrawn in 1.0.23).
 
 1.0.19	2026-12-26
-	- Reconciled README.md MeasurementDate statement to unknown (matching all 12 SNIRF files and CHANGES 1.0.15).
-	- Added Experimental protocol and participant subset section documenting event structure (15 events, 10 s duration, trial_type 0/1/2) and stating that participants.tsv does not identify whether the above-knee amputation participant is among the 12 released.
+	- README: protocol and participants described.
 
 1.0.18	2026-12-20
-	- Renamed README to README.md and added Directory layout section matching all 12 subjects (40 channels, 10.1725 Hz).
-	- Cleaned historical removed-path tokens in CHANGES, verified official CC-BY-4.0 LICENSE file, and normalized CHANGES headers to tab-separated semver.
+	- README renamed to README.md and directory layout added.
 
 1.0.17	2026-12-12
-	- Reconciled dataset_description.json Name, Version (1.0.17), pinned SourceDatasets Version (1), complete upstream Authors (5), and verified ethics metadata.
-	- quarantined and removed 55 remaining sourcedata/auxiliary file(s) from HEAD; pinned .gitattributes so text/HTML sidecars stay in regular Git, aligned README with exact HEAD contents and prior review feedback, and added 4-file regular-Git derivatives/neuralreport/ QC summary.
+	- Source version pinned, authors completed, source files removed, NeuralReport added.
 
 1.0.16	2026-12-06
-	- version and CHANGES history refreshed; release re-verified (validator, identifier screen, licence check, CI) with no data change.
-	- removed 1 redundant original source file(s) (1 x .tsv) from the release tree.
-	- reworded 2 stale Name-change line(s) in CHANGES that named titles other than the current Name.
-	- removed 1 README sentence(s) that claim archives/documents are shipped although none is tracked.
-	- Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+	- README and CHANGES revised.
 
 1.0.15	2026-12-02
-	- Omitted 166 redundant raw recording and archive files under the upstream Figshare archive directory/ (eliminating NIRx header-date and source SNIRF date findings); provenance manifests and Figshare v1 DOI citation are retained.
-	- Set SNIRF metaDataTags/MeasurementDate to 'unknown' across all 12 BIDS SNIRF files under sub-*/nirs/ (verified bit-identical signal arrays, time vectors, probe, and stim groups).
-	- Updated README (At a glance recording count, sourcedata inventory, CC-BY-4.0 licence wording), the source provenance readme, and the legacy deposit script ($HOME path).
-	- Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+	- Source copies removed; SNIRF measurement dates set to "unknown".
 
 1.0.14	2026-12-01
-	- Enrichment: SourceDatasets DOI bare.
-	- Enrichment: README citation section.
-	- Enrichment: README licence/ethics status.
-	- Enrichment: README at-a-glance.
-	- Enrichment: removed 4 doc/image files.
-	- Enrichment: removed stale file reference the upstream paper directory/10.3389_frobt.2025.1695169.pdf from README.
-	- Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+	- README sections and source DOI revised; 4 document or image files removed.
 
 1.0.13	2026-11-30
-	- CHANGES rewritten as a consistent, dated release history; no data changed.
+	- CHANGES rewritten as a dated release history.
 
 1.0.12	2026-11-30
-	- Name set to "Right Knee fNIRS MI Dataset" on 2026-11-20.
-	- README: the mapping from source codes to BIDS labels is stated to be in the subject mapping table (it said the mapping was not included).
+	- Name set to "Right Knee fNIRS MI Dataset", the title of the source.
 
 1.0.11	2026-11-19
-	- Remaining notes on the distribution of this dataset (the source provenance readme, code/ notes) corrected; the source licence permits redistribution.
+	- Notes on licence and distribution corrected.
 
 1.0.10	2026-11-18
-	- the source licence text: wording on redistribution corrected; the source licence permits redistribution.
+	- Licence note corrected.
 
 1.0.9	2026-11-18
-	- LICENSE added with the full licence text; Version field added to dataset_description.json.
+	- LICENSE and Version added.
 
 1.0.8	2026-11-18
-	- README: wording on the distribution of this dataset corrected; the source licence permits redistribution.
-	- dataset_description.json: GeneratedBy description reworded accordingly.
+	- Wording in README and GeneratedBy corrected.
 
 1.0.7	2026-11-17
-	- README: outdated note saying that the original files are not included removed (they are under sourcedata/).
+	- Outdated README note removed.
 
 1.0.6	2026-11-14
-	- Intermediate title in an earlier revision, since superseded by the current Name: fNIRS with motion during motor imagery of flexion and extension of the right knee in adults (Khan et al. 2025).
-	- GeneratedBy CodeURL now points to the conversion code in code/.
-	- Paper DOI badge added to the README.
+	- Title and code link updated.
 
 1.0.5	2026-11-14
-	- Privacy: document-author properties that named persons other than the authors replaced by "anonymized" in 1 document(s) under sourcedata/.
+	- Document properties cleaned.
 
 1.0.4	2026-11-13
-	- the paper-match directory/: wording of the notes edited; no fact or value changed.
+	- Paper comparison notes reworded.
 
 1.0.3	2026-11-12
-	- derivatives/fnirs-montage/ added: montage derivative with the optode and channel positions of the recordings (31 files).
+	- derivatives/fnirs-montage/ added.
 
 1.0.2	2026-11-08
-	- Comparison with the associated paper added: the paper-match directory/ and the README section "Paper and verification".
-	- the upstream paper directory/10.3389_frobt.2025.1695169.txt added: plain text of the paper.
-	- dataset_description.json: EthicsApprovals added.
-	- *_nirs.json (12 files): ManufacturersModelName and NIRSPlacementScheme added from the associated paper; no value read from the data changed.
-	- README "Known issues": 1 difference between the paper and the data recorded; the data were kept.
+	- EthicsApprovals, device model and placement scheme added from the paper.
 
 1.0.1	2026-11-05
-	- the upstream Figshare archive directory/ added: the 166 files of the original release as downloaded, with a checksum manifest (MANIFEST.tsv); the source provenance readme and the source licence text describe origin and licence.
-	- code/ added: the conversion code with run.sh to reproduce the conversion, and review reports.
-	- the upstream paper directory/ added: PDF copy of the open-access paper with its licence note (LICENSE.txt).
-	- code/qc/ added: QC results (unit and channel-layout checks).
-	- code/processing/ added: one-command fNIRS processing (config.py, fnirs_pipeline.py).
-	- Intermediate title in an earlier revision, since superseded by the current Name: fNIRS during motor imagery of the right knee (Khan et al. 2025).
-	- CHANGES added.
+	- Conversion code, processing scripts and quality checks added.
 
 1.0.0	2026-11-05
-	- Initial release: conversion to BIDS (BIDS-NIRS, SNIRF) of the public data release "Right Knee fNIRS MI Dataset" (doi:10.6084/m9.figshare.29983768.v1): 12 participants, 12 recordings. The dataset Name was the title of the source release.
+	- Initial BIDS-NIRS conversion of doi:10.6084/m9.figshare.29983768.v1: 12 recordings.
