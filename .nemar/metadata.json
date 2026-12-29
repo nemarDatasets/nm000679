@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Right Knee fNIRS MI Dataset",
-  "description": "A BIDS-NIRS conversion of 22 continuous-wave fNIRS recordings of right-knee motor imagery, one per participant (21 healthy adults and 1 with a right above-knee amputation). Participants imagined knee flexion and extension following on-screen cues. The data were acquired with a NIRx NIRSport2 system and converted from the Figshare release that accompanies a Frontiers in Robotics and AI publication.",
-  "methods_description": "Data were recorded with a NIRx NIRSport2 continuous-wave system at about 10.17 Hz using 8 sources and 8 detectors. The 20 source-detector pairs were measured at 760 and 850 nm, giving 40 channels per recording. Participants imagined knee flexion and extension following on-screen cues. Recordings were stored as SNIRF 1.1 files, and acquisition dates were anonymized.",
+  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings from 22 participants performing right-knee motor imagery. The cohort includes 21 healthy adults and one participant with a right above-knee amputation. Recordings were acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 760 and 850 nm), and the dataset supports research on brain-computer interfaces and lower-limb rehabilitation.",
+  "methods_description": "Data were recorded with a NIRx NIRSport2 continuous-wave fNIRS system at about 10.17 Hz using 8 sources and 8 detectors. This gave 20 source-detector pairs at 760 and 850 nm, or 40 channels. Participants imagined knee flexion and extension following on-screen cues. Recordings were converted to SNIRF 1.1 and organized in BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -81,5 +81,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a753e338d4087b0cd5583c5b8a1426a7190109304f7e0b805ade31fca9ad1550"
+  "source_hash": "61d157b84eb323db99778b40ceb4bb856a70ea862b2979d812b995d1354582f5"
 }
